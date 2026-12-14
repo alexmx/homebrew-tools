@@ -1,8 +1,8 @@
 class Pls < Formula
   desc "Ask for your own scripts in plain words, with Apple's on-device model"
   homepage "https://github.com/alexmx/pls"
-  url "https://github.com/alexmx/pls/releases/download/v0.1.0/pls-0.1.0-macos.zip"
-  sha256 "8e38280a5e5ec4fdc291d9da93b52df055ca7b75db520d81f5337d982551888e"
+  url "https://github.com/alexmx/pls/releases/download/v0.2.0/pls-0.2.0-macos.zip"
+  sha256 "da9d19e1e794afd845274beaa508b3f1ce429cc9635b88b308f63f95aae53c15"
   license "MIT"
 
   depends_on arch: :arm64
