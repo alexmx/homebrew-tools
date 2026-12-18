@@ -1,8 +1,8 @@
 class Xc < Formula
   desc "A better way to run xcodebuild"
   homepage "https://github.com/alexmx/xc"
-  url "https://github.com/alexmx/xc/releases/download/v1.2.2/xc-1.2.2-macos.zip"
-  sha256 "f021b778bac9bb06e0bed45b59aa156bd61c13f1c83e0eba504cc1b062d793ed"
+  url "https://github.com/alexmx/xc/releases/download/v1.3.0/xc-1.3.0-macos.zip"
+  sha256 "8f57ff8e1e9e30a471b48bf1f93c3c486ed328ac01ec1562f576bc67b99afbed"
   license "MIT"
 
   depends_on macos: :sequoia
