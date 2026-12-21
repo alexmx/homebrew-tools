@@ -1,8 +1,8 @@
 class Peek < Formula
   desc "See and control any macOS app via accessibility API"
   homepage "https://github.com/alexmx/peek"
-  url "https://github.com/alexmx/peek/releases/download/v1.18.0/peek-1.18.0-macos.zip"
-  sha256 "ab905226f0acab555006907ffc5c68e093f5a35e246e2cb2b91253d24f53d341"
+  url "https://github.com/alexmx/peek/releases/download/v1.18.1/peek-1.18.1-macos.zip"
+  sha256 "d631165c582e91ff597592ee5e186f92a102e92bee49caf8e3912779b04bf936"
   license "MIT"
 
   depends_on macos: :sequoia
